@@ -125,6 +125,10 @@ Ergebnis als GitHub-Issue – ob das klappt, ist noch offen.
    - A119 V3: Nach dem Update prüfen, ob die Version auf `-NECKTIED` endet; liegt die Datei noch auf der Karte,
      sie löschen, damit die Kamera beim nächsten Start nicht erneut aktualisiert.
 
+**Einstellungen beim Neu-Flashen:** A329- und A229-Familie und VS1 behalten ihre Einstellungen, wenn eine neue
+NECKTIED-Version auf dieselbe VIOFO-Firmware kommt; „Sonne“ im HDR-Menü bleibt aktiv. Kommt die Kamera von einer
+anderen Firmware-Version, setzt sie wie bei jedem Update zurück. Andere Kameras: wie bei jedem Update.
+
 **Rückweg:** die Original-Firmware von VIOFO genauso aufspielen (Punkte 3–4 von Schritt 2).
 
 ## Unterstützte Kameras

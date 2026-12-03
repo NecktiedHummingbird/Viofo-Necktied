@@ -125,6 +125,10 @@ GitHub issue – whether this works is still open.
    - A119 V3: after the update, check that the version ends in `-NECKTIED`; if the file is still on the card,
      delete it so the camera does not update again at the next start.
 
+**Settings when flashing again:** the A329 and A229 family and the VS1 keep their settings when a new NECKTIED
+version goes onto the same VIOFO firmware; "Sun" in the HDR menu stays on. Coming from a different firmware
+version, the camera resets like after any update. Other cameras: as after any update.
+
 **Going back:** install the original firmware from VIOFO the same way (steps 3–4 of step 2).
 
 ## Supported cameras
